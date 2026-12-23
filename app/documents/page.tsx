@@ -2,6 +2,8 @@ import { db } from "@/lib/db";
 import { documents } from "@/lib/schema";
 import DocumentsClient, { type Doc } from "@/components/documents-client";
 
+export const dynamic = "force-dynamic";
+
 export default async function DocumentsPage() {
   const allDocs = await db.select().from(documents);
 
